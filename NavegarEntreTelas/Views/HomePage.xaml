@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavegarEntreTelas.Views.HomePage"
+             Title="NewPage1">
+    <VerticalStackLayout Padding="24" Spacing="14">
+        <Label 
+            Text="Bem vindo a página inicial"
+            FontSize="25"
+            HorizontalOptions="Center"/>
+
+        <Frame 
+            BackgroundColor="Blue"
+            HeightRequest="200"
+            WidthRequest="200"
+            HorizontalOptions="Center">
+            <Frame.Background>
+            <LinearGradientBrush>
+                <GradientStop Color="Aqua" Offset="0"/>
+                <GradientStop Color="Purple" Offset="0"/>
+            </LinearGradientBrush>
+            </Frame.Background>
+        </Frame>
+        
+        <Label Text="Digite uma mensagem" />
+        <Entry x:Name="MensagemEntry"
+                   Placeholder="Escreva algo..."
+                   ReturnType="Done"/>
+
+        <Button Text="Ir para Detalhes"
+                Clicked="IrParaDetalhesClicked" />
+    </VerticalStackLayout>
+</ContentPage>
